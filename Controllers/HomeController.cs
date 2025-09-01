@@ -1,32 +1,23 @@
-using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using TallerMecanico.Models;
+using TallerMecanico.Data;
 
-namespace TallerMecanico.Controllers
+public class HomeController : Controller
 {
-    public class HomeController : Controller
+    private readonly DatosDbContext _context;
+
+    public HomeController(DatosDbContext context)
     {
-        private readonly ILogger<HomeController> _logger;
+        _context = context;
+    }
 
-        public HomeController(ILogger<HomeController> logger)
-        {
-            _logger = logger;
-        }
+    public IActionResult Index()
+    {
+        ViewBag.TotalClientes = _context.Clientes.Count();
+        ViewBag.TotalVehiculos = _context.Vehiculos.Count();
+        ViewBag.TotalMecanicos = _context.Mecanicos.Count();
+        ViewBag.TotalOrdenes = _context.OrdenesTrabajo.Count();
 
-        public IActionResult Index()
-        {
-            return View();
-        }
-
-        public IActionResult Privacy()
-        {
-            return View();
-        }
-
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-        public IActionResult Error()
-        {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
-        }
+        return View();
     }
 }
+

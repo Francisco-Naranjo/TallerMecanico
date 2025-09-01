@@ -1,68 +1,59 @@
 ﻿@model TallerMecanico.Models.Entidades.VehiculoModel
 
 @{
-    ViewData["Title"] = "Create";
+    ViewData["Title"] = "Crear Vehículo";
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
-<h1>Create</h1>
+<h2 class="mb-4">➕ Crear Vehículo</h2>
 
-<h4>VehiculoModel</h4>
-<hr />
-<div class="row">
-    <div class="col-md-4">
-        <form asp-action="Create">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <div class="form-group">
-                <label asp-for="Marca" class="control-label"></label>
-                <input asp-for="Marca" class="form-control" />
-                <span asp-validation-for="Marca" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Modelo" class="control-label"></label>
-                <input asp-for="Modelo" class="form-control" />
-                <span asp-validation-for="Modelo" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Anio" class="control-label"></label>
-                <input asp-for="Anio" class="form-control" />
-                <span asp-validation-for="Anio" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Placa" class="control-label"></label>
-                <input asp-for="Placa" class="form-control" />
-                <span asp-validation-for="Placa" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="ClienteModelId" class="control-label"></label>
-                <select asp-for="ClienteModelId" class ="form-control" asp-items="ViewBag.ClienteModelId"></select>
-            </div>
-            <div class="form-group">
-                <label asp-for="FechaCreacion" class="control-label"></label>
-                <input asp-for="FechaCreacion" class="form-control" />
-                <span asp-validation-for="FechaCreacion" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="FechaActualizacion" class="control-label"></label>
-                <input asp-for="FechaActualizacion" class="form-control" />
-                <span asp-validation-for="FechaActualizacion" class="text-danger"></span>
-            </div>
-            <div class="form-group form-check">
-                <label class="form-check-label">
-                    <input class="form-check-input" asp-for="isDelete" /> @Html.DisplayNameFor(model => model.isDelete)
-                </label>
-            </div>
-            <div class="form-group">
-                <input type="submit" value="Create" class="btn btn-primary" />
-            </div>
-        </form>
-    </div>
-</div>
+<div class="card shadow p-4 col-md-6">
+    <form asp-action="Create" method="post">
+        @Html.AntiForgeryToken()
 
-<div>
-    <a asp-action="Index">Back to List</a>
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Marca" class="form-label"></label>
+            <input asp-for="Marca" class="form-control" placeholder="Ingrese marca..." />
+            <span asp-validation-for="Marca" class="text-danger"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Modelo" class="form-label"></label>
+            <input asp-for="Modelo" class="form-control" placeholder="Ingrese modelo..." />
+            <span asp-validation-for="Modelo" class="text-danger"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Anio" class="form-label"></label>
+            <input asp-for="Anio" class="form-control" placeholder="Ingrese año..." />
+            <span asp-validation-for="Anio" class="text-danger"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Placa" class="form-label"></label>
+            <input asp-for="Placa" class="form-control" placeholder="Ingrese placa..." />
+            <span asp-validation-for="Placa" class="text-danger"></span>
+        </div>
+
+        <!-- Dropdown para seleccionar Cliente -->
+        <div class="form-group mb-3">
+            <label asp-for="ClienteModelId" class="form-label">Cliente</label>
+            <select asp-for="ClienteModelId" class="form-select"
+                    asp-items="@(new SelectList(ViewBag.Clientes ?? new List<TallerMecanico.Models.Entidades.ClienteModel>(), "Id", "Nombres"))">
+                <option value="">-- Seleccione Cliente --</option>
+            </select>
+            <span asp-validation-for="ClienteModelId" class="text-danger"></span>
+        </div>
+
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-success">💾 Guardar</button>
+            <a asp-action="Index" class="btn btn-secondary">↩️ Volver</a>
+        </div>
+    </form>
 </div>
 
 @section Scripts {
-    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    @await Html.PartialAsync("_ValidationScriptsPartial")
 }

@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|c:\\users\\lenovo core i5\\desktop\\tarea5\\tallermecanico\\views\\vehiculos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|solutionrelative:views\\vehiculos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|c:\\users\\lenovo core i5\\desktop\\tarea5\\tallermecanico\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|c:\\users\\lenovo core i5\\desktop\\tarea5\\tallermecanico\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|c:\\users\\lenovo core i5\\desktop\\tarea5\\tallermecanico\\views\\vehiculos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|solutionrelative:views\\vehiculos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|c:\\users\\lenovo core i5\\desktop\\tarea5\\tallermecanico\\models\\entidades\\vehiculomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|solutionrelative:models\\entidades\\vehiculomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6E69C4CC-FE28-48D2-A4F6-53C5D1B9C720}|TallerMecanico.csproj|c:\\users\\lenovo core i5\\desktop\\tarea5\\tallermecanico\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
@@ -23,19 +35,62 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Views\\Vehiculos\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Vehiculos\\Index.cshtml",
-              "ToolTip": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Views\\Vehiculos\\Index.cshtml",
-              "RelativeToolTip": "Views\\Vehiculos\\Index.cshtml",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAwwCoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-01T04:26:50.358Z",
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:56:02.723Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T06:50:33.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VehiculoModel.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Models\\Entidades\\VehiculoModel.cs",
+              "RelativeDocumentMoniker": "Models\\Entidades\\VehiculoModel.cs",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Models\\Entidades\\VehiculoModel.cs",
+              "RelativeToolTip": "Models\\Entidades\\VehiculoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:17:21.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Views\\Vehiculos\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Vehiculos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\Views\\Vehiculos\\Create.cshtml",
+              "RelativeToolTip": "Views\\Vehiculos\\Create.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T06:13:14.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "site.css",
               "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\Desktop\\Tarea5\\TallerMecanico\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\site.css",

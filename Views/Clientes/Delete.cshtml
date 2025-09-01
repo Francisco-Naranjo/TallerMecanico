@@ -1,0 +1,35 @@
+﻿@model TallerMecanico.Models.Entidades.ClienteModel
+
+@{
+    ViewData["Title"] = "Eliminar Cliente";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4 text-danger">🗑️ Eliminar Cliente</h2>
+
+<div class="card shadow p-4">
+    <h5>¿Está seguro de eliminar este cliente?</h5>
+
+    <dl class="row">
+        <dt class="col-sm-3">Nombres</dt>
+        <dd class="col-sm-9">@Model.Nombres</dd>
+
+        <dt class="col-sm-3">Apellidos</dt>
+        <dd class="col-sm-9">@Model.Apellidos</dd>
+
+        <dt class="col-sm-3">Teléfono</dt>
+        <dd class="col-sm-9">@Model.Telefono</dd>
+
+        <dt class="col-sm-3">Email</dt>
+        <dd class="col-sm-9">@Model.Email</dd>
+    </dl>
+
+    <form asp-action="DeleteConfirmed" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="d-flex gap-2 mt-3">
+            <button type="submit" class="btn btn-danger">✅ Confirmar</button>
+            <a asp-action="Index" class="btn btn-secondary">↩️ Cancelar</a>
+        </div>
+    </form>
+</div>
+
